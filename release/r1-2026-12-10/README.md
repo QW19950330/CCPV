@@ -25,4 +25,4 @@ In an extracted S6 directory run `python -B verify_export.py`. In an extracted S
 
 Original author code is licensed under MIT; eligible author-owned documentation, weights and derived statistics are licensed under CC BY 4.0. Third-party material retains its applicable terms; see the repository’s release/THIRD_PARTY_NOTICES.md and the notices in the individual archives. This collection contains scripts, derived records and figures, not a mirror of the tracking datasets.
 
-[CCPV repository](https://github.com/QW19950330/CCPV) · [Zenodo version collection](https://doi.org/10.5281/zenodo.24370616) · [November archive](https://doi.org/10.5281/zenodo.24380547)
+[CCPV repository](https://github.com/QW19950330/CCPV) · [December 2026 Zenodo archive](https://doi.org/10.5281/zenodo.25060133) · [Zenodo version collection](https://doi.org/10.5281/zenodo.24370616) · [November archive](https://doi.org/10.5281/zenodo.24380547)
