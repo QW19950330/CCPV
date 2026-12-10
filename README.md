@@ -7,6 +7,10 @@ Companion archive collection: **CCPV revision: frozen code, derived inputs, and 
 
 This metadata revision preserves the frozen source snapshot; [SOURCE_SNAPSHOT_PROVENANCE.json](SOURCE_SNAPSHOT_PROVENANCE.json) distinguishes byte-identical source files from updated release metadata.
 
+## Current manuscript supporting files
+
+[Download the 10 December 2026 supporting information](release/r1-2026-12-10/README.md), including the eight numbered files, verification instructions, source-data links and SHA-256 checksums. The sections below document the earlier frozen release.
+
 ## What is in this clone
 
 | Directory | Purpose |
